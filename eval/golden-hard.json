@@ -1,0 +1,11 @@
+[
+  { "q": "Como o modelo decide qual função chamar?", "expect": "03-agentes-de-ia.md" },
+  { "q": "O que um servidor expõe para os clientes de IA?", "expect": "04-mcp-model-context-protocol.md" },
+  { "q": "Como saber o que o agente fez e quanto custou?", "expect": "05-avaliacao-e-observabilidade.md" },
+  { "q": "Quanto texto o modelo consegue ler de uma vez?", "expect": "01-fundamentos-ia-generativa.md" },
+  { "q": "Como testar o sistema tentando fazê-lo errar?", "expect": "05-avaliacao-e-observabilidade.md" },
+  { "q": "O que fazer quando a ferramenta falha?", "expect": "03-agentes-de-ia.md" },
+  { "q": "Como dividir documentos longos antes de indexar?", "expect": "02-rag-recuperacao-aumentada.md" },
+  { "q": "Onde publico e monitoro meu agente na plataforma da Microsoft?", "expect": "06-microsoft-foundry-visao-geral.md" },
+  { "q": "Como evitar que o bot invente respostas?", "expect": "01-fundamentos-ia-generativa.md" }
+]

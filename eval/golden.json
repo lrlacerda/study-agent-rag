@@ -1,0 +1,18 @@
+[
+  { "q": "O que é RAG e como ele reduz alucinações?", "expect": "02-rag-recuperacao-aumentada.md" },
+  { "q": "Quais são as etapas do pipeline de RAG?", "expect": "02-rag-recuperacao-aumentada.md" },
+  { "q": "Qual a diferença entre busca lexical BM25 e busca vetorial com embeddings?", "expect": "02-rag-recuperacao-aumentada.md" },
+  { "q": "O que significa alucinação em um modelo de linguagem?", "expect": "01-fundamentos-ia-generativa.md" },
+  { "q": "Para que serve a temperatura nos parâmetros de geração?", "expect": "01-fundamentos-ia-generativa.md" },
+  { "q": "O que é a janela de contexto de um LLM?", "expect": "01-fundamentos-ia-generativa.md" },
+  { "q": "Qual a diferença entre um agente de IA e uma automação tradicional?", "expect": "03-agentes-de-ia.md" },
+  { "q": "Como funciona o laço de um agente com ferramentas?", "expect": "03-agentes-de-ia.md" },
+  { "q": "Por que limitar o número de passos de um agente?", "expect": "03-agentes-de-ia.md" },
+  { "q": "O que é o Model Context Protocol e quais são seus papéis cliente e servidor?", "expect": "04-mcp-model-context-protocol.md" },
+  { "q": "Qual transporte do MCP roda o servidor como processo local?", "expect": "04-mcp-model-context-protocol.md" },
+  { "q": "O que é hit@k e MRR na avaliação de recuperação?", "expect": "05-avaliacao-e-observabilidade.md" },
+  { "q": "O que é red teaming e guardrails?", "expect": "05-avaliacao-e-observabilidade.md" },
+  { "q": "Como registrar tracing e logs de um agente?", "expect": "05-avaliacao-e-observabilidade.md" },
+  { "q": "Como criar agentes no Microsoft Foundry?", "expect": "06-microsoft-foundry-visao-geral.md" },
+  { "q": "Qual o ciclo de trabalho recomendado antes de publicar um agente no Foundry?", "expect": "06-microsoft-foundry-visao-geral.md" }
+]
